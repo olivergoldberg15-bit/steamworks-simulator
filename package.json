@@ -1,0 +1,1 @@
+{"name":"steamworks-simulator","private":true,"type":"module","scripts":{"build":"bun build.mjs"},"dependencies":{"three":"0.170.0","cannon-es":"0.20.0"}}
