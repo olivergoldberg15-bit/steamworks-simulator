@@ -222,6 +222,18 @@ body.riding #leftmenu,body:not(.riding) #return,body.menu #hint,body.tray #hint{
 #desk button[data-knob]{position:fixed;transform:translate(-50%,-50%);cursor:ns-resize;touch-action:none;z-index:4}
 #desk>div{position:fixed;top:72px;left:50%;transform:translateX(-50%);width:max-content;max-width:96vw}
 #desk button:hover{background:#724324}
+
+#opts{padding:7px 40px 7px 12px;gap:10px;background:#141819;border-bottom:1px solid #ffffff14}
+#opts label,#fleet{display:flex;align-items:center;gap:6px}
+#opts input#handfit{width:15px;height:15px;accent-color:#deb371}
+#opts label{cursor:pointer}
+#fleet button{font:12px Arial;height:29px;padding:0 9px;border:1px solid #ffffff20;background:#ffffff06;color:#e0d5c3}
+#fleet .bay:before{content:"";width:10px;height:10px;border:1px solid #ffffff60;background:var(--enamel);border-radius:50%}
+#fleet button:hover,#fleet [aria-pressed=true]{background:#453b2d;border-color:#bc985b;color:#ffe6b4}
+#edit:has(.fitChoice){flex-wrap:wrap;justify-content:center}
+#edit .fitChoice:hover{border-color:#d5b775;color:#ffdf95}
+#speed .gradeReadout{position:absolute;bottom:calc(100% - 8px);left:14px;white-space:nowrap;padding:8px 11px;border-left:2px solid #daa65d;background:#181c1ee8;color:#ffe3a8;letter-spacing:.25px;border-radius:2px}
+#edit:has(.fitChoice){width:max-content}
 </style></head>
 <body><canvas id="scene"></canvas><div id="shade"></div>
 <button id="room7">E &nbsp; · &nbsp; Engine room</button><button id="yard7" hidden></button><div id="pins"></div>
